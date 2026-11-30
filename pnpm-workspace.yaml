@@ -1,0 +1,8 @@
+# pnpm settings live here, not in `.npmrc`, which pnpm reads for auth and registry values only.
+#
+# Build scripts are blocked unless listed. lefthook links its binary in its install script.
+allowBuilds:
+  lefthook: true
+# 1440 minutes (24 hours). Declared explicitly: left implicit, pnpm falls back to a version that is too new instead
+# of failing.
+minimumReleaseAge: 1440

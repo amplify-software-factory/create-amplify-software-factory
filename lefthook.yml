@@ -1,0 +1,10 @@
+# A fast local net. Install: `pnpm install` runs it via the `prepare` script.
+# Prerequisite: betterleaks on PATH (`brew install betterleaks`).
+pre-commit:
+  parallel: true
+  jobs:
+    - name: check
+      run: pnpm check
+    # Staged content only, so a secret is caught before it reaches history.
+    - name: secrets
+      run: betterleaks git --config .betterleaks.toml --staged --no-banner --redact

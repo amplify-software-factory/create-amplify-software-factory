@@ -1,0 +1,5 @@
+# betterleaks config. Every call passes `--config .betterleaks.toml` (lefthook.yml); a call without it scans with the
+# default rules only. Accepted one-off findings go in .betterleaksignore.
+title = "create-amplify-software-factory"
+[extend]
+useDefault = true
